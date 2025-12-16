@@ -1,0 +1,245 @@
+/* Estilo general */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+  color: #1b365d;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Títulos */
+h1 {
+  color: #fdfdfd;
+  margin-bottom: 10px;
+}
+
+h2, h3 {
+  color: #2e6b3f; /* Verde institucional */
+  margin-bottom: 5px;
+}
+
+/* Pantalla de inicio */
+#pantalla-inicio {
+  background-color: #0A2A43; /* Azul institucional oscuro */
+  padding: 30px;
+  border-radius: 10px;
+  margin: 40px auto;
+  max-width: 600px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.25);
+  color: #ffffff;
+  border: 3px solid #FFD700; /* Borde dorado institucional */
+}
+
+#pantalla-inicio p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+#pantalla-inicio input {
+  padding: 10px;
+  font-size: 16px;
+  width: 100%;
+  max-width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Botón de inicio */
+#pantalla-inicio button {
+  background-color: #0072ce; /* Azul institucional */
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#pantalla-inicio button:hover {
+  background-color: #005fa3;
+}
+
+/* Área de juego */
+#juego {
+  margin-top: 30px;
+}
+
+/* Pista */
+#pista {
+  font-weight: bold;
+  font-size: 24px;
+  margin: 15px 0;
+  background-color: #cce5ff;
+  color: #1b365d;
+  padding: 10px;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+/* Palabra en juego */
+#palabra {
+  font-size: 28px;
+  letter-spacing: 10px;
+  margin: 20px 0;
+  font-weight: bold;
+  color: #2e6b3f;
+}
+
+/* Teclado */
+#teclado {
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+.fila-teclado {
+  margin-bottom: 10px;
+}
+
+#teclado button {
+  margin: 5px;
+  padding: 10px 14px;
+  font-size: 16px;
+  background-color: #0072ce;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  transition: background-color 0.3s ease;
+}
+
+#teclado button:hover {
+  background-color: #005fa3;
+}
+
+/* Intentos y resultado */
+#intentos, #resultado {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #1b365d;
+}
+
+/* Botón general */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #0072ce;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Figura del ahorcado */
+.ahorcado {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.ahorcado img {
+  max-width: 150px;
+  height: auto;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Letras correctas y erradas */
+#teclado button.letra-correcta {
+  background-color: #4CAF50 !important; /* Verde acierto */
+  color: white !important;
+  border: none;
+  font-weight: bold;
+  opacity: 1 !important;
+  pointer-events: none;
+}
+
+#teclado button.letra-errada {
+  background-color: #F44336 !important; /* Rojo error */
+  color: white !important;
+  border: none;
+  font-weight: bold;
+  opacity: 1 !important;
+  pointer-events: none;
+}
+
+/* Teclas deshabilitadas sin perder color */
+#teclado button:disabled {
+  opacity: 1 !important;
+  cursor: not-allowed;
+}
+/* Palabra correcta resaltada al fallar */
+.palabra-correcta-resaltada {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 6px 12px;
+  background-color: #F44336; /* Rojo fuerte institucional */
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 22px;
+  border-radius: 6px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  box-shadow: 0 0 8px rgba(0,0,0,0.35);
+}
+/* ✅ Mensaje general */
+#resultado {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #0A2A43; /* Azul institucional oscuro */
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* ✅ Palabra correcta resaltada al fallar */
+.palabra-correcta-resaltada {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 6px 12px;
+  background-color: #F44336; /* Rojo fuerte */
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 22px;
+  border-radius: 6px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  box-shadow: 0 0 8px rgba(0,0,0,0.35);
+}
+
+/* ✅ Mensaje de acierto */
+.mensaje-acierto {
+  color: #4CAF50; /* Verde éxito */
+  font-size: 26px;
+  text-shadow: 0 0 6px rgba(0,0,0,0.2);
+  animation: bounce 0.5s ease;
+}
+
+/* ✅ Mensaje de victoria total */
+.mensaje-victoria {
+  color: #FFD700; /* Dorado institucional */
+  font-size: 28px;
+  text-shadow: 0 0 10px rgba(0,0,0,0.4);
+  animation: glow 1s ease-in-out infinite alternate;
+}
+
+/* ✅ Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bounce {
+  0% { transform: scale(0.9); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 6px #FFD700; }
+  to { text-shadow: 0 0 16px #ffea7a; }
+}
